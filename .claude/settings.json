@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(ls \"/Users/abhi/Downloads/Statistic.ally/NY1 FPFVG/\"Copy_of_TV*)",
+      "Read(//Applications/**)",
+      "Bash(ls \"/Users/abhi/Downloads/Statistic.ally/NY1 FPFVG/\"recalc*)",
+      "Bash(/Applications/LibreOffice.app/Contents/MacOS/soffice --version)",
+      "Bash(export PATH=\"$PATH:/Applications/LibreOffice.app/Contents/MacOS\")",
+      "Bash(printf \"1\\\\n\\\\n\\\\n\\\\n\")",
+      "Bash(printf \"2\\\\n0.04 0.08\\\\n0.10 0.05\\\\n0.03 0.06\\\\n0.05 0.09\\\\n0.04 0.07\\\\n0.05 0.08\\\\n0.04 0.06\\\\n0.05 0.07\\\\n0.05 0.06\\\\n0.10 0.06\\\\ndone\\\\n\\\\n\\\\n\\\\n\")",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(node -e \":*)",
+      "Bash(ls \"/Users/abhi/Downloads/Statistic.ally/Fractal Sweep/\"*.xlsx)",
+      "Bash(ls \"/Users/abhi/Downloads/Statistic.ally/NY1 FPFVG/\"*.xlsx)",
+      "Bash(ls \"/Users/abhi/Downloads/Statistic.ally/Fractal Sweep/\"*.py \"/Users/abhi/Downloads/Statistic.ally/Fractal Sweep/Copy_of_TV_Backtester\"*)",
+      "Bash(ls \"/Users/abhi/Downloads/Statistic.ally/Fractal Sweep/\"*.py)",
+      "Bash(cp \"/Users/abhi/Downloads/Statistic.ally/NY1 FPFVG/Copy_of_TV_Backtester__1_.xlsx\" \"/Users/abhi/Downloads/Statistic.ally/Fractal Sweep/\")",
+      "Bash(cp \"/Users/abhi/Downloads/Statistic.ally/NY1 FPFVG/recalc.py\" \"/Users/abhi/Downloads/Statistic.ally/Fractal Sweep/\")",
+      "Bash(printf \"2\\\\n\\\\n\\\\n\\\\n\")",
+      "Bash(ls /Users/abhi/Downloads/Statistic.ally/Fractal Sweep/*.xlsx)",
+      "Bash(ls \"/Users/abhi/Downloads/Statistic.ally/Fractal Sweep/\"*.html)",
+      "Bash(lsof -i :8001 -sTCP:LISTEN)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(ls -la /Users/abhi/Downloads/Statistic.ally/NY1 FPFVG/*.py)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:8001/Fractal%20Sweep/model_dashboard.html\")",
+      "Bash(grep -E \"\\\\.py$\")",
+      "Read(//Users/abhi/.claude/skills/frontend-slides/**)",
+      "Bash(open \"/Users/abhi/Downloads/Statistic.ally/.claude-design/slide-previews/style-a.html\")",
+      "Bash(open \"/Users/abhi/Downloads/Statistic.ally/.claude-design/slide-previews/style-b.html\")",
+      "Bash(open \"/Users/abhi/Downloads/Statistic.ally/.claude-design/slide-previews/style-c.html\")",
+      "Bash(open \"/Users/abhi/Downloads/Statistic.ally/fractal-sweep-presentation.html\")"
+    ]
+  }
+}
