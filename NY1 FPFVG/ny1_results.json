@@ -19,7 +19,7 @@
           "med_mae_pct": 0.1427,
           "avg_mfe_pct": 0.2651,
           "med_mfe_pct": 0.1323,
-          "generated_at": "2026-03-28T19:04:03.904350"
+          "generated_at": "2026-03-29T08:57:52.891224"
         },
         "overall": {
           "n": 2722,
@@ -70193,7 +70193,7 @@
           "med_mae_pct": 0.0564,
           "avg_mfe_pct": 0.1066,
           "med_mfe_pct": 0.0918,
-          "generated_at": "2026-03-28T19:04:03.925331"
+          "generated_at": "2026-03-29T08:57:52.912722"
         },
         "overall": {
           "n": 2722,
@@ -140367,7 +140367,7 @@
           "med_mae_pct": 0.0573,
           "avg_mfe_pct": 0.1081,
           "med_mfe_pct": 0.0953,
-          "generated_at": "2026-03-28T19:04:03.947528"
+          "generated_at": "2026-03-29T08:57:52.935726"
         },
         "overall": {
           "n": 2722,
@@ -210541,7 +210541,7 @@
           "med_mae_pct": 0.0583,
           "avg_mfe_pct": 0.1097,
           "med_mfe_pct": 0.0997,
-          "generated_at": "2026-03-28T19:04:03.969805"
+          "generated_at": "2026-03-29T08:57:52.957000"
         },
         "overall": {
           "n": 2722,
@@ -280715,7 +280715,7 @@
           "med_mae_pct": 0.0587,
           "avg_mfe_pct": 0.1108,
           "med_mfe_pct": 0.0997,
-          "generated_at": "2026-03-28T19:04:03.990528"
+          "generated_at": "2026-03-29T08:57:52.977656"
         },
         "overall": {
           "n": 2722,
@@ -350889,7 +350889,7 @@
           "med_mae_pct": 0.0616,
           "avg_mfe_pct": 0.1179,
           "med_mfe_pct": 0.0997,
-          "generated_at": "2026-03-28T19:04:04.011121"
+          "generated_at": "2026-03-29T08:57:52.998588"
         },
         "overall": {
           "n": 2722,
@@ -421063,7 +421063,7 @@
           "med_mae_pct": 0.0606,
           "avg_mfe_pct": 0.1149,
           "med_mfe_pct": 0.0997,
-          "generated_at": "2026-03-28T19:04:04.031729"
+          "generated_at": "2026-03-29T08:57:53.019423"
         },
         "overall": {
           "n": 2722,
@@ -491237,7 +491237,7 @@
           "med_mae_pct": 0.0594,
           "avg_mfe_pct": 0.1121,
           "med_mfe_pct": 0.0997,
-          "generated_at": "2026-03-28T19:04:04.052058"
+          "generated_at": "2026-03-29T08:57:53.041414"
         },
         "overall": {
           "n": 2722,
@@ -561411,7 +561411,7 @@
           "med_mae_pct": 0.0612,
           "avg_mfe_pct": 0.1162,
           "med_mfe_pct": 0.0997,
-          "generated_at": "2026-03-28T19:04:04.072191"
+          "generated_at": "2026-03-29T08:57:53.064014"
         },
         "overall": {
           "n": 2722,
@@ -631585,7 +631585,7 @@
           "med_mae_pct": 0.0604,
           "avg_mfe_pct": 0.1135,
           "med_mfe_pct": 0.0997,
-          "generated_at": "2026-03-28T19:04:04.092394"
+          "generated_at": "2026-03-29T08:57:53.084763"
         },
         "overall": {
           "n": 2722,
@@ -701759,7 +701759,7 @@
           "med_mae_pct": 0.0621,
           "avg_mfe_pct": 0.1192,
           "med_mfe_pct": 0.0997,
-          "generated_at": "2026-03-28T19:04:04.112655"
+          "generated_at": "2026-03-29T08:57:53.105639"
         },
         "overall": {
           "n": 2722,
@@ -771932,7 +771932,7 @@
           "med_mae_pct": 0.1372,
           "avg_mfe_pct": 0.2745,
           "med_mfe_pct": 0.1425,
-          "generated_at": "2026-03-28T19:04:04.119782"
+          "generated_at": "2026-03-29T08:57:53.113318"
         },
         "overall": {
           "n": 476,
@@ -773954,7 +773954,7 @@
           "med_mae_pct": 0.0524,
           "avg_mfe_pct": 0.1064,
           "med_mfe_pct": 0.0939,
-          "generated_at": "2026-03-28T19:04:04.125299"
+          "generated_at": "2026-03-29T08:57:53.118983"
         },
         "overall": {
           "n": 476,
@@ -775976,7 +775976,7 @@
           "med_mae_pct": 0.0527,
           "avg_mfe_pct": 0.1096,
           "med_mfe_pct": 0.0965,
-          "generated_at": "2026-03-28T19:04:04.130844"
+          "generated_at": "2026-03-29T08:57:53.124682"
         },
         "overall": {
           "n": 476,
@@ -777998,7 +777998,7 @@
           "med_mae_pct": 0.0548,
           "avg_mfe_pct": 0.1116,
           "med_mfe_pct": 0.1003,
-          "generated_at": "2026-03-28T19:04:04.136365"
+          "generated_at": "2026-03-29T08:57:53.130218"
         },
         "overall": {
           "n": 476,
@@ -780020,7 +780020,7 @@
           "med_mae_pct": 0.0553,
           "avg_mfe_pct": 0.1128,
           "med_mfe_pct": 0.101,
-          "generated_at": "2026-03-28T19:04:04.141820"
+          "generated_at": "2026-03-29T08:57:53.135760"
         },
         "overall": {
           "n": 476,
@@ -782042,7 +782042,7 @@
           "med_mae_pct": 0.0582,
           "avg_mfe_pct": 0.1213,
           "med_mfe_pct": 0.101,
-          "generated_at": "2026-03-28T19:04:04.147319"
+          "generated_at": "2026-03-29T08:57:53.141371"
         },
         "overall": {
           "n": 476,
@@ -784064,7 +784064,7 @@
           "med_mae_pct": 0.0573,
           "avg_mfe_pct": 0.1175,
           "med_mfe_pct": 0.101,
-          "generated_at": "2026-03-28T19:04:04.152779"
+          "generated_at": "2026-03-29T08:57:53.146924"
         },
         "overall": {
           "n": 476,
@@ -786086,7 +786086,7 @@
           "med_mae_pct": 0.0558,
           "avg_mfe_pct": 0.1141,
           "med_mfe_pct": 0.101,
-          "generated_at": "2026-03-28T19:04:04.158154"
+          "generated_at": "2026-03-29T08:57:53.152550"
         },
         "overall": {
           "n": 476,
@@ -788108,7 +788108,7 @@
           "med_mae_pct": 0.0581,
           "avg_mfe_pct": 0.1193,
           "med_mfe_pct": 0.101,
-          "generated_at": "2026-03-28T19:04:04.163520"
+          "generated_at": "2026-03-29T08:57:53.158067"
         },
         "overall": {
           "n": 476,
@@ -790130,7 +790130,7 @@
           "med_mae_pct": 0.0568,
           "avg_mfe_pct": 0.1156,
           "med_mfe_pct": 0.101,
-          "generated_at": "2026-03-28T19:04:04.176604"
+          "generated_at": "2026-03-29T08:57:53.170504"
         },
         "overall": {
           "n": 476,
@@ -792152,7 +792152,7 @@
           "med_mae_pct": 0.0595,
           "avg_mfe_pct": 0.1229,
           "med_mfe_pct": 0.101,
-          "generated_at": "2026-03-28T19:04:04.183430"
+          "generated_at": "2026-03-29T08:57:53.175899"
         },
         "overall": {
           "n": 476,
@@ -794173,7 +794173,7 @@
           "med_mae_pct": 0.1457,
           "avg_mfe_pct": 0.2644,
           "med_mfe_pct": 0.1434,
-          "generated_at": "2026-03-28T19:04:04.187603"
+          "generated_at": "2026-03-29T08:57:53.179876"
         },
         "overall": {
           "n": 236,
@@ -796185,7 +796185,7 @@
           "med_mae_pct": 0.0525,
           "avg_mfe_pct": 0.1093,
           "med_mfe_pct": 0.0925,
-          "generated_at": "2026-03-28T19:04:04.191687"
+          "generated_at": "2026-03-29T08:57:53.183930"
         },
         "overall": {
           "n": 236,
@@ -798197,7 +798197,7 @@
           "med_mae_pct": 0.053,
           "avg_mfe_pct": 0.1147,
           "med_mfe_pct": 0.0951,
-          "generated_at": "2026-03-28T19:04:04.195719"
+          "generated_at": "2026-03-29T08:57:53.187903"
         },
         "overall": {
           "n": 236,
@@ -800209,7 +800209,7 @@
           "med_mae_pct": 0.0551,
           "avg_mfe_pct": 0.1163,
           "med_mfe_pct": 0.0998,
-          "generated_at": "2026-03-28T19:04:04.199876"
+          "generated_at": "2026-03-29T08:57:53.191889"
         },
         "overall": {
           "n": 236,
@@ -802221,7 +802221,7 @@
           "med_mae_pct": 0.0558,
           "avg_mfe_pct": 0.1169,
           "med_mfe_pct": 0.0998,
-          "generated_at": "2026-03-28T19:04:04.204052"
+          "generated_at": "2026-03-29T08:57:53.195784"
         },
         "overall": {
           "n": 236,
@@ -804233,7 +804233,7 @@
           "med_mae_pct": 0.0585,
           "avg_mfe_pct": 0.1242,
           "med_mfe_pct": 0.0998,
-          "generated_at": "2026-03-28T19:04:04.208117"
+          "generated_at": "2026-03-29T08:57:53.199626"
         },
         "overall": {
           "n": 236,
@@ -806245,7 +806245,7 @@
           "med_mae_pct": 0.058,
           "avg_mfe_pct": 0.1213,
           "med_mfe_pct": 0.0998,
-          "generated_at": "2026-03-28T19:04:04.212129"
+          "generated_at": "2026-03-29T08:57:53.203505"
         },
         "overall": {
           "n": 236,
@@ -808257,7 +808257,7 @@
           "med_mae_pct": 0.0567,
           "avg_mfe_pct": 0.1186,
           "med_mfe_pct": 0.0998,
-          "generated_at": "2026-03-28T19:04:04.216171"
+          "generated_at": "2026-03-29T08:57:53.207428"
         },
         "overall": {
           "n": 236,
@@ -810269,7 +810269,7 @@
           "med_mae_pct": 0.0582,
           "avg_mfe_pct": 0.1228,
           "med_mfe_pct": 0.0998,
-          "generated_at": "2026-03-28T19:04:04.220152"
+          "generated_at": "2026-03-29T08:57:53.211265"
         },
         "overall": {
           "n": 236,
@@ -812281,7 +812281,7 @@
           "med_mae_pct": 0.0578,
           "avg_mfe_pct": 0.1207,
           "med_mfe_pct": 0.0998,
-          "generated_at": "2026-03-28T19:04:04.224099"
+          "generated_at": "2026-03-29T08:57:53.215097"
         },
         "overall": {
           "n": 236,
@@ -814293,7 +814293,7 @@
           "med_mae_pct": 0.0614,
           "avg_mfe_pct": 0.1254,
           "med_mfe_pct": 0.0998,
-          "generated_at": "2026-03-28T19:04:04.228065"
+          "generated_at": "2026-03-29T08:57:53.218990"
         },
         "overall": {
           "n": 236,
@@ -816304,7 +816304,7 @@
           "med_mae_pct": 0.1544,
           "avg_mfe_pct": 0.249,
           "med_mfe_pct": 0.1369,
-          "generated_at": "2026-03-28T19:04:04.231230"
+          "generated_at": "2026-03-29T08:57:53.222161"
         },
         "overall": {
           "n": 113,
@@ -818316,7 +818316,7 @@
           "med_mae_pct": 0.0559,
           "avg_mfe_pct": 0.1094,
           "med_mfe_pct": 0.0937,
-          "generated_at": "2026-03-28T19:04:04.234454"
+          "generated_at": "2026-03-29T08:57:53.225371"
         },
         "overall": {
           "n": 113,
@@ -820328,7 +820328,7 @@
           "med_mae_pct": 0.0579,
           "avg_mfe_pct": 0.1103,
           "med_mfe_pct": 0.0943,
-          "generated_at": "2026-03-28T19:04:04.237533"
+          "generated_at": "2026-03-29T08:57:53.228451"
         },
         "overall": {
           "n": 113,
@@ -822340,7 +822340,7 @@
           "med_mae_pct": 0.066,
           "avg_mfe_pct": 0.111,
           "med_mfe_pct": 0.0949,
-          "generated_at": "2026-03-28T19:04:04.240583"
+          "generated_at": "2026-03-29T08:57:53.231485"
         },
         "overall": {
           "n": 113,
@@ -824352,7 +824352,7 @@
           "med_mae_pct": 0.066,
           "avg_mfe_pct": 0.1116,
           "med_mfe_pct": 0.0949,
-          "generated_at": "2026-03-28T19:04:04.243610"
+          "generated_at": "2026-03-29T08:57:53.234655"
         },
         "overall": {
           "n": 113,
@@ -826364,7 +826364,7 @@
           "med_mae_pct": 0.0681,
           "avg_mfe_pct": 0.1209,
           "med_mfe_pct": 0.0949,
-          "generated_at": "2026-03-28T19:04:04.246634"
+          "generated_at": "2026-03-29T08:57:53.237628"
         },
         "overall": {
           "n": 113,
@@ -828376,7 +828376,7 @@
           "med_mae_pct": 0.0663,
           "avg_mfe_pct": 0.1168,
           "med_mfe_pct": 0.0949,
-          "generated_at": "2026-03-28T19:04:04.249693"
+          "generated_at": "2026-03-29T08:57:53.240605"
         },
         "overall": {
           "n": 113,
@@ -830388,7 +830388,7 @@
           "med_mae_pct": 0.066,
           "avg_mfe_pct": 0.114,
           "med_mfe_pct": 0.0949,
-          "generated_at": "2026-03-28T19:04:04.252783"
+          "generated_at": "2026-03-29T08:57:53.243618"
         },
         "overall": {
           "n": 113,
@@ -832400,7 +832400,7 @@
           "med_mae_pct": 0.0681,
           "avg_mfe_pct": 0.1189,
           "med_mfe_pct": 0.0949,
-          "generated_at": "2026-03-28T19:04:04.255775"
+          "generated_at": "2026-03-29T08:57:53.246660"
         },
         "overall": {
           "n": 113,
@@ -834412,7 +834412,7 @@
           "med_mae_pct": 0.0663,
           "avg_mfe_pct": 0.1159,
           "med_mfe_pct": 0.0949,
-          "generated_at": "2026-03-28T19:04:04.258762"
+          "generated_at": "2026-03-29T08:57:53.249668"
         },
         "overall": {
           "n": 113,
@@ -836424,7 +836424,7 @@
           "med_mae_pct": 0.0696,
           "avg_mfe_pct": 0.1215,
           "med_mfe_pct": 0.0949,
-          "generated_at": "2026-03-28T19:04:04.261721"
+          "generated_at": "2026-03-29T08:57:53.252765"
         },
         "overall": {
           "n": 113,
@@ -838435,7 +838435,7 @@
           "med_mae_pct": 0.1601,
           "avg_mfe_pct": 0.2355,
           "med_mfe_pct": 0.1446,
-          "generated_at": "2026-03-28T19:04:04.264342"
+          "generated_at": "2026-03-29T08:57:53.255393"
         },
         "overall": {
           "n": 53,
@@ -840447,7 +840447,7 @@
           "med_mae_pct": 0.0664,
           "avg_mfe_pct": 0.1231,
           "med_mfe_pct": 0.1002,
-          "generated_at": "2026-03-28T19:04:04.267138"
+          "generated_at": "2026-03-29T08:57:53.257934"
         },
         "overall": {
           "n": 53,
@@ -842459,7 +842459,7 @@
           "med_mae_pct": 0.0681,
           "avg_mfe_pct": 0.124,
           "med_mfe_pct": 0.1007,
-          "generated_at": "2026-03-28T19:04:04.269788"
+          "generated_at": "2026-03-29T08:57:53.260739"
         },
         "overall": {
           "n": 53,
@@ -844471,7 +844471,7 @@
           "med_mae_pct": 0.0748,
           "avg_mfe_pct": 0.1243,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.272431"
+          "generated_at": "2026-03-29T08:57:53.263544"
         },
         "overall": {
           "n": 53,
@@ -846483,7 +846483,7 @@
           "med_mae_pct": 0.0748,
           "avg_mfe_pct": 0.1253,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.275073"
+          "generated_at": "2026-03-29T08:57:53.266173"
         },
         "overall": {
           "n": 53,
@@ -848495,7 +848495,7 @@
           "med_mae_pct": 0.0759,
           "avg_mfe_pct": 0.1398,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.277794"
+          "generated_at": "2026-03-29T08:57:53.268776"
         },
         "overall": {
           "n": 53,
@@ -850507,7 +850507,7 @@
           "med_mae_pct": 0.0748,
           "avg_mfe_pct": 0.1339,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.280772"
+          "generated_at": "2026-03-29T08:57:53.271308"
         },
         "overall": {
           "n": 53,
@@ -852519,7 +852519,7 @@
           "med_mae_pct": 0.0748,
           "avg_mfe_pct": 0.1302,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.283687"
+          "generated_at": "2026-03-29T08:57:53.273920"
         },
         "overall": {
           "n": 53,
@@ -854531,7 +854531,7 @@
           "med_mae_pct": 0.0759,
           "avg_mfe_pct": 0.136,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.286294"
+          "generated_at": "2026-03-29T08:57:53.276805"
         },
         "overall": {
           "n": 53,
@@ -856543,7 +856543,7 @@
           "med_mae_pct": 0.0748,
           "avg_mfe_pct": 0.1319,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.288859"
+          "generated_at": "2026-03-29T08:57:53.279645"
         },
         "overall": {
           "n": 53,
@@ -858555,7 +858555,7 @@
           "med_mae_pct": 0.0759,
           "avg_mfe_pct": 0.1403,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.291480"
+          "generated_at": "2026-03-29T08:57:53.282275"
         },
         "overall": {
           "n": 53,
@@ -860566,7 +860566,7 @@
           "med_mae_pct": 0.1787,
           "avg_mfe_pct": 0.2031,
           "med_mfe_pct": 0.1432,
-          "generated_at": "2026-03-28T19:04:04.293848"
+          "generated_at": "2026-03-29T08:57:53.284847"
         },
         "overall": {
           "n": 21,
@@ -862093,7 +862093,7 @@
           "med_mae_pct": 0.0681,
           "avg_mfe_pct": 0.121,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.296126"
+          "generated_at": "2026-03-29T08:57:53.287431"
         },
         "overall": {
           "n": 21,
@@ -863620,7 +863620,7 @@
           "med_mae_pct": 0.0681,
           "avg_mfe_pct": 0.121,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.298464"
+          "generated_at": "2026-03-29T08:57:53.289888"
         },
         "overall": {
           "n": 21,
@@ -865147,7 +865147,7 @@
           "med_mae_pct": 0.0726,
           "avg_mfe_pct": 0.121,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.300742"
+          "generated_at": "2026-03-29T08:57:53.292196"
         },
         "overall": {
           "n": 21,
@@ -866674,7 +866674,7 @@
           "med_mae_pct": 0.0726,
           "avg_mfe_pct": 0.123,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.303112"
+          "generated_at": "2026-03-29T08:57:53.294693"
         },
         "overall": {
           "n": 21,
@@ -868201,7 +868201,7 @@
           "med_mae_pct": 0.0726,
           "avg_mfe_pct": 0.1337,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.305433"
+          "generated_at": "2026-03-29T08:57:53.297220"
         },
         "overall": {
           "n": 21,
@@ -869728,7 +869728,7 @@
           "med_mae_pct": 0.0726,
           "avg_mfe_pct": 0.1286,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.307705"
+          "generated_at": "2026-03-29T08:57:53.299600"
         },
         "overall": {
           "n": 21,
@@ -871255,7 +871255,7 @@
           "med_mae_pct": 0.0726,
           "avg_mfe_pct": 0.123,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.309953"
+          "generated_at": "2026-03-29T08:57:53.302010"
         },
         "overall": {
           "n": 21,
@@ -872782,7 +872782,7 @@
           "med_mae_pct": 0.0726,
           "avg_mfe_pct": 0.1337,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.312203"
+          "generated_at": "2026-03-29T08:57:53.304373"
         },
         "overall": {
           "n": 21,
@@ -874309,7 +874309,7 @@
           "med_mae_pct": 0.0726,
           "avg_mfe_pct": 0.1266,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.314455"
+          "generated_at": "2026-03-29T08:57:53.306820"
         },
         "overall": {
           "n": 21,
@@ -875836,7 +875836,7 @@
           "med_mae_pct": 0.0726,
           "avg_mfe_pct": 0.1349,
           "med_mfe_pct": 0.1043,
-          "generated_at": "2026-03-28T19:04:04.317196"
+          "generated_at": "2026-03-29T08:57:53.309228"
         },
         "overall": {
           "n": 21,
