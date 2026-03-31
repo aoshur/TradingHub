@@ -31,7 +31,13 @@
       "Bash(open \"/Users/abhi/Downloads/Statistic.ally/.claude-design/slide-previews/style-a.html\")",
       "Bash(open \"/Users/abhi/Downloads/Statistic.ally/.claude-design/slide-previews/style-b.html\")",
       "Bash(open \"/Users/abhi/Downloads/Statistic.ally/.claude-design/slide-previews/style-c.html\")",
-      "Bash(open \"/Users/abhi/Downloads/Statistic.ally/fractal-sweep-presentation.html\")"
+      "Bash(open \"/Users/abhi/Downloads/Statistic.ally/fractal-sweep-presentation.html\")",
+      "Bash(crontab -l)",
+      "WebFetch(domain:databento.com)",
+      "Bash(pkill -f live_scanner.py)",
+      "Bash(launchctl load:*)",
+      "Bash(launchctl list:*)",
+      "Bash(nc -zv 127.0.0.1 4002)"
     ]
   }
 }
