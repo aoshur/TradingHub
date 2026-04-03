@@ -7762,7 +7762,7 @@
               "max_dd_pct": 11.82,
               "total_pnl_usd": 9566.33,
               "sharpe": 12.84,
-              "ce": 19.123
+              "ce": 6.548655
             },
             "by_hour": [
               {
@@ -9186,7 +9186,7 @@
               "max_dd_pct": 3.57,
               "total_pnl_usd": 6207.98,
               "sharpe": 14.19,
-              "ce": 23.452
+              "ce": 9.4776
             },
             "by_hour": [
               {
@@ -10167,7 +10167,7 @@
               "max_dd_pct": 3.86,
               "total_pnl_usd": 2790.9,
               "sharpe": 10.97,
-              "ce": 29.4
+              "ce": 4.89879
             },
             "by_hour": [
               {
@@ -10893,7 +10893,7 @@
               "max_dd_pct": 4.88,
               "total_pnl_usd": 1580.18,
               "sharpe": 7.68,
-              "ce": 49.346
+              "ce": 2.933398
             },
             "by_hour": [],
             "by_session": [
@@ -11445,7 +11445,7 @@
               "max_dd_pct": 5.0,
               "total_pnl_usd": 634.73,
               "sharpe": 7.1,
-              "ce": 2.952
+              "ce": 1.35924
             },
             "by_hour": [],
             "by_session": [
@@ -21059,7 +21059,7 @@
               "max_dd_pct": 12.5,
               "total_pnl_usd": 6299.55,
               "sharpe": 9.68,
-              "ce": 14.281
+              "ce": 2.745
             },
             "by_hour": [
               {
@@ -22708,7 +22708,7 @@
               "max_dd_pct": 4.51,
               "total_pnl_usd": 4253.62,
               "sharpe": 10.17,
-              "ce": 17.574
+              "ce": 3.86505
             },
             "by_hour": [
               {
@@ -23779,7 +23779,7 @@
               "max_dd_pct": 3.44,
               "total_pnl_usd": 2741.17,
               "sharpe": 9.63,
-              "ce": 21.633
+              "ce": 3.851421
             },
             "by_hour": [
               {
@@ -24574,7 +24574,7 @@
               "max_dd_pct": 3.96,
               "total_pnl_usd": 1878.3,
               "sharpe": 8.33,
-              "ce": 33.135
+              "ce": 3.158805
             },
             "by_hour": [],
             "by_session": [
@@ -25162,7 +25162,7 @@
               "max_dd_pct": 5.0,
               "total_pnl_usd": 316.12,
               "sharpe": 6.1,
-              "ce": 2.952
+              "ce": 0.478262
             },
             "by_hour": [],
             "by_session": [
@@ -50963,7 +50963,7 @@
               "max_dd_pct": 3.52,
               "total_pnl_usd": 52193.47,
               "sharpe": 13.31,
-              "ce": 29.047
+              "ce": 11.968365
             },
             "by_hour": [
               {
@@ -55124,7 +55124,7 @@
               "max_dd_pct": 5.43,
               "total_pnl_usd": 17687.03,
               "sharpe": 11.37,
-              "ce": 14.356
+              "ce": 6.05377
             },
             "by_hour": [
               {
@@ -57389,7 +57389,7 @@
               "max_dd_pct": 4.75,
               "total_pnl_usd": 7332.98,
               "sharpe": 11.94,
-              "ce": 14.426
+              "ce": 4.241864
             },
             "by_hour": [
               {
@@ -58733,7 +58733,7 @@
               "max_dd_pct": 9.28,
               "total_pnl_usd": 2701.35,
               "sharpe": 8.0,
-              "ce": 21.133
+              "ce": 1.716572
             },
             "by_hour": [
               {
@@ -59634,7 +59634,7 @@
               "max_dd_pct": 3.99,
               "total_pnl_usd": 1896.75,
               "sharpe": 10.68,
-              "ce": 23.997
+              "ce": 2.91846
             },
             "by_hour": [
               {
@@ -87037,7 +87037,7 @@
               "max_dd_pct": 4.53,
               "total_pnl_usd": 39800.03,
               "sharpe": 13.32,
-              "ce": 25.813
+              "ce": 7.882737
             },
             "by_hour": [
               {
@@ -91468,7 +91468,7 @@
               "max_dd_pct": 3.37,
               "total_pnl_usd": 15579.22,
               "sharpe": 13.91,
-              "ce": 13.107
+              "ce": 5.51755
             },
             "by_hour": [
               {
@@ -93835,7 +93835,7 @@
               "max_dd_pct": 3.96,
               "total_pnl_usd": 6151.5,
               "sharpe": 14.47,
-              "ce": 13.948
+              "ce": 3.439106
             },
             "by_hour": [
               {
@@ -95179,7 +95179,7 @@
               "max_dd_pct": 4.89,
               "total_pnl_usd": 3194.32,
               "sharpe": 14.07,
-              "ce": 19.843
+              "ce": 2.595164
             },
             "by_hour": [
               {
@@ -96080,7 +96080,7 @@
               "max_dd_pct": 3.81,
               "total_pnl_usd": 1585.12,
               "sharpe": 11.98,
-              "ce": 23.997
+              "ce": 2.14272
             },
             "by_hour": [
               {
@@ -121779,7 +121779,7 @@
               "max_dd_pct": 12.24,
               "total_pnl_usd": 43132.28,
               "sharpe": 10.48,
-              "ce": 23.074
+              "ce": 6.619275
             },
             "by_hour": [
               {
@@ -125835,7 +125835,7 @@
               "max_dd_pct": 5.07,
               "total_pnl_usd": 16211.92,
               "sharpe": 10.42,
-              "ce": 14.382
+              "ce": 4.111536
             },
             "by_hour": [
               {
@@ -128109,7 +128109,7 @@
               "max_dd_pct": 6.13,
               "total_pnl_usd": 7381.35,
               "sharpe": 9.23,
-              "ce": 15.728
+              "ce": 2.36108
             },
             "by_hour": [
               {
@@ -129648,7 +129648,7 @@
               "max_dd_pct": 12.82,
               "total_pnl_usd": 1582.2,
               "sharpe": 3.82,
-              "ce": 18.959
+              "ce": 0.396638
             },
             "by_hour": [
               {
@@ -130738,7 +130738,7 @@
               "max_dd_pct": 15.0,
               "total_pnl_usd": 778.72,
               "sharpe": 3.73,
-              "ce": 13.352
+              "ce": 0.364287
             },
             "by_hour": [
               {
@@ -157262,7 +157262,7 @@
               "max_dd_pct": 12.84,
               "total_pnl_usd": 35384.18,
               "sharpe": 11.01,
-              "ce": 21.238
+              "ce": 4.211784
             },
             "by_hour": [
               {
@@ -161552,7 +161552,7 @@
               "max_dd_pct": 3.89,
               "total_pnl_usd": 17370.67,
               "sharpe": 12.44,
-              "ce": 12.744
+              "ce": 4.437471
             },
             "by_hour": [
               {
@@ -164015,7 +164015,7 @@
               "max_dd_pct": 8.02,
               "total_pnl_usd": 8457.07,
               "sharpe": 10.73,
-              "ce": 15.543
+              "ce": 2.77112
             },
             "by_hour": [
               {
@@ -165587,7 +165587,7 @@
               "max_dd_pct": 11.4,
               "total_pnl_usd": 4104.45,
               "sharpe": 9.45,
-              "ce": 18.959
+              "ce": 1.671882
             },
             "by_hour": [
               {
@@ -166677,7 +166677,7 @@
               "max_dd_pct": 15.0,
               "total_pnl_usd": 1838.93,
               "sharpe": 11.62,
-              "ce": 13.352
+              "ce": 1.28729
             },
             "by_hour": [
               {
@@ -216315,7 +216315,7 @@
               "max_dd_pct": 3.08,
               "total_pnl_usd": 173100.37,
               "sharpe": 9.16,
-              "ce": 35.898
+              "ce": 17.868411
             },
             "by_hour": [
               {
@@ -225447,7 +225447,7 @@
               "max_dd_pct": 3.66,
               "total_pnl_usd": 66312.0,
               "sharpe": 11.12,
-              "ce": 27.798
+              "ce": 8.831214
             },
             "by_hour": [
               {
@@ -230479,7 +230479,7 @@
               "max_dd_pct": 4.73,
               "total_pnl_usd": 31002.08,
               "sharpe": 10.82,
-              "ce": 39.14
+              "ce": 9.004408
             },
             "by_hour": [
               {
@@ -233242,7 +233242,7 @@
               "max_dd_pct": 7.06,
               "total_pnl_usd": 14550.3,
               "sharpe": 8.1,
-              "ce": 36.278
+              "ce": 5.09242
             },
             "by_hour": [
               {
@@ -235147,7 +235147,7 @@
               "max_dd_pct": 8.39,
               "total_pnl_usd": 6738.52,
               "sharpe": 9.25,
-              "ce": 19.9
+              "ce": 4.63096
             },
             "by_hour": [
               {
@@ -286217,7 +286217,7 @@
               "max_dd_pct": 4.23,
               "total_pnl_usd": 149078.47,
               "sharpe": 10.96,
-              "ce": 35.675
+              "ce": 12.00879
             },
             "by_hour": [
               {
@@ -295511,7 +295511,7 @@
               "max_dd_pct": 7.18,
               "total_pnl_usd": 64016.33,
               "sharpe": 12.12,
-              "ce": 27.338
+              "ce": 8.032959
             },
             "by_hour": [
               {
@@ -300597,7 +300597,7 @@
               "max_dd_pct": 6.62,
               "total_pnl_usd": 30396.83,
               "sharpe": 11.94,
-              "ce": 39.079
+              "ce": 8.292879
             },
             "by_hour": [
               {
@@ -303378,7 +303378,7 @@
               "max_dd_pct": 6.09,
               "total_pnl_usd": 19460.03,
               "sharpe": 11.8,
-              "ce": 36.278
+              "ce": 8.654506
             },
             "by_hour": [
               {
@@ -305283,7 +305283,7 @@
               "max_dd_pct": 7.26,
               "total_pnl_usd": 5771.47,
               "sharpe": 13.47,
-              "ce": 19.9
+              "ce": 3.5266
             },
             "by_hour": [
               {
